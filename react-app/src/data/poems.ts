@@ -452,7 +452,7 @@ export const poems: Poem[] = [
     dateISO: "2023-11-05",
     readTime: 1,
     excerpt: "Appreciate the possibility of new relationships as you naturally…",
-    image: "/media/poetry/relationships.webp",
+    image: "/media/poetry/poetry-hero.webp",
     imageAlt: "A Walking Shadow Poetry performance still from the piece Relationships",
     externalUrl: "https://www.instagram.com/reel/CzQvh7-sr_r/",
     performanceNote: "Performed on 5 November 2023. The full recording was published on Instagram.",
